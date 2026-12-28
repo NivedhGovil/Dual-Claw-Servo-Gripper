@@ -2,7 +2,3 @@
 
 
 
-
-
-## Timelapse links
-
