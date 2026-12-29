@@ -149,7 +149,9 @@ I designed the handle which will get attached to the gripper system, so that it 
 Then handle will house batteries, a switch, a capacitor, an ATiny85 microcontroller and a connection to the micro servo. 
 I filleted the edges to make it smooth too. 
 
-<img width="1220" height="809" alt="image" src="https://github.com/user-attachments/assets/6d26cf97-97e1-4708-bf13-d38fce7a7735" />
+Later on, I realised that the cavity was too small to house the electronics, so I resized it to make it better, by updating the dimensions. 
+
+<img width="1916" height="862" alt="image" src="https://github.com/user-attachments/assets/fc4e6ab8-ca45-47ae-af51-cc4f045569d2" />
 
 **Timelapses**: 
 *https://lapse.hackclub.com/timelapse/UvffYeX0yG4f
