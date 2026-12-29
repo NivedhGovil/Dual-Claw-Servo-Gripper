@@ -1,10 +1,10 @@
 
 # 25 November, 2026
 
-I wanted to build a claw that could grab small things, using a tiny servo motor. I had an **SG90 micro servo**, so I decided to design the whole claw around it. <br>
+I wanted to build a claw that could grab small things, using a tiny servo motor. I had an **SG90 micro servo**, so I decided to design the whole claw for it. <br>
 But before starting, I had a lot of questions in my head.
 
-So then I started **brainstorming**.
+I started **brainstorming**.
 - How would I hold the servo motor in place?
 - How could one servo move two claws at the same time?
 - How big should everything be so that it actually fits?
