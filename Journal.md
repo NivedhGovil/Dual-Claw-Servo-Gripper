@@ -143,9 +143,15 @@ All the fixed parts are in a new assembly called **Assembly 2 (fixed)**, with a 
 <img width="550" alt="Fixed gripper in Assembly 2" src="images/12-fixed-gripper-dec28.jpg" />
 <img width="650" alt="Fixed gripper with the claws closed" src="images/13-fixed-gripper-closed-dec28.jpg" />
 
-# What's next?
+# 29 December, 2026
 
-* 3D print the mount, the two claws and the washer, and check if everything fits.
-* Measure my real servo and its horn, since every SG90 is slightly different.
-* Connect the servo to a controller and write the code to open and close the claw.
-* Stick some rubber on the claws for a better grip, and test which objects it can pick up.
+I designed the handle which will get attached to the gripper system, so that it is easy to hold. 
+Then handle will house batteries, a switch, a capacitor, an ATiny85 microcontroller and a connection to the micro servo. 
+I filleted the edges to make it smooth too. 
+
+<img width="1220" height="809" alt="image" src="https://github.com/user-attachments/assets/6d26cf97-97e1-4708-bf13-d38fce7a7735" />
+
+**Timelapses**: 
+*https://lapse.hackclub.com/timelapse/UvffYeX0yG4f
+*https://lapse.hackclub.com/timelapse/19xCloPSRvPX
+
