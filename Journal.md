@@ -154,6 +154,6 @@ Later on, I realised that the cavity was too small to house the electronics, so 
 <img width="1916" height="862" alt="image" src="https://github.com/user-attachments/assets/fc4e6ab8-ca45-47ae-af51-cc4f045569d2" />
 
 **Timelapses**: 
-*https://lapse.hackclub.com/timelapse/UvffYeX0yG4f
-*https://lapse.hackclub.com/timelapse/19xCloPSRvPX
-
+* https://lapse.hackclub.com/timelapse/UvffYeX0yG4f
+* https://lapse.hackclub.com/timelapse/19xCloPSRvPX
+* https://lapse.hackclub.com/timelapse/GFC-weWnOY--
