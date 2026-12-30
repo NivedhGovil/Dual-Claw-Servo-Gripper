@@ -16,7 +16,7 @@ Then I sketched the mount on the Top plane. The servo sits in a rectangular pock
 
 <img width="500" alt="Mount on 25 November" src="images/01-mount-nov25.jpg" />
 
-After that, I made **Assembly 1** and put the mount and the servo into it. I fixed the mount in place and tried a Fastened mate to put the servo into the pocket, but I removed it for now.
+After that, I made **Assembly 1** and put the mount and the servo into it. I fixed the mount in place and tried a Fastened mate to put the servo into the pocket. 
 
 <img width="750" alt="Mount and servo in Assembly 1" src="images/02-mount-and-servo-nov25.jpg" />
 
@@ -34,10 +34,12 @@ So I went back to Sketch 1 and changed the pocket width from **12.5 mm to 12.86 
 
 ## Starting the claw
 
-Now the big question was: how do I make two claws move with only one motor? <br>
-I thought, "What if the claw on the servo has a gear, and it turns a second gear on the pin?" That way, when one claw moves, the other one moves the opposite way, and they close together like tongs.
+Now I asked myself: how do I make two claws move with only one motor? <br>
+I researched online and got an idea: "What if the claw on the servo has a gear, and it turns a second gear on the pin?" That way, when one claw moves, the other one moves the opposite way, and they close together like tongs.
 
 To get ideas, I imported two models into my document: a claw with a servo horn, and an MG90S servo. Then I made a new Part Studio for my own claw. I used Onshape's **Spur Gear** feature to make a gear with **25 teeth**, and then sketched and extruded an arm coming out of it.
+
+I used MG90S because it has the same size as a SG90 servo. 
 
 <img width="600" alt="First claw with a 25-tooth gear" src="images/04-first-claw-25-teeth-dec3.jpg" />
 
@@ -45,8 +47,6 @@ To get ideas, I imported two models into my document: a claw with a servo horn, 
 * https://lapse.hackclub.com/timelapse/cIHIcx8u957c
 
 # 13 December, 2026
-
-This was my longest day on the project.
 
 ## Cleaning up
 
@@ -63,6 +63,8 @@ The two gears have to touch each other, so their size depends on how far apart t
 
 * Minimum distance: 10.920 mm
 * Maximum distance: 15.840 mm
+
+*Distances taken from Onshape's Measure tool*
 
 The center distance is halfway between these two: (10.920 + 15.840) ÷ 2 = **13.38 mm**.
 
@@ -84,7 +86,7 @@ I picked 14 teeth because two equal gears with fewer than about 13 teeth can get
 
 ## Making the gears turn together
 
-I put two claws into the assembly, one on the servo shaft and one on the pin, and gave each one a **Revolute mate**. Then I added a **Gear relation** (ratio 1) between them. It took me a few tries to get this right. I had to add the Gear relation four times before it worked! <br>
+I put two claws into the assembly, one on the servo shaft and one on the pin, and gave each one a **Revolute mate**. Then I added a **Gear relation** (ratio 1) between them. It took me a few tries to get this right. I had to add the Gear relation four times before it worked! It failed to work initially because the gear's were slightly different. <br>
 At first both gears turned the same way, so I ticked **Reverse direction**. But the teeth were still crashing into each other, because both gears had a tooth in the same spot. I fixed this by rotating the mate connectors: **11°** on one claw and **−8°** on the other. After that, the teeth fit into each other's gaps, and turning one claw turns the other.
 
 I also tried adding a few more features to the mount (a new sketch, a plane and an extrude), but I removed them because I didn't need them. At the end, I made two more copies of the claw (**Servo motor Claw Copy 1** and **Servo motor Claw v2**) to try out changes to the arm.
@@ -95,12 +97,6 @@ I also tried adding a few more features to the mount (a new sketch, a plane and 
 * https://lapse.hackclub.com/timelapse/7LR_MC0ljrku
 * https://lapse.hackclub.com/timelapse/JWXLFBmjykpa
 
-# 14 December, 2026
-
-## Trying out drawings and checking the gears
-
-I tried making an engineering **drawing** of the gripper, and I also tried an app called **Cadasio** inside Onshape. I deleted both of them later. <br>
-In the evening, I went back to the gears and tested **14, 15 and 16 teeth** again, and adjusted the revolute mates and the gear relation. In the end, I kept **14 teeth**, since that was what my calculation said.
 
 # 19 December, 2026
 
@@ -114,7 +110,7 @@ I added a **fillet** to the claw and tried a few different sizes for it, so that
 
 ## Checking the size of the claw
 
-I opened the arm's sketch and extrude again to see if I should make the arm longer, but I kept the design the same for now. This is what the gripper looks like right now.
+I opened the arm's sketch and extrude again to see if I should make the arm longer, but I kept the design the same for now. 
 
 <img width="650" alt="Gripper on 26 December" src="images/09-gripper-final-dec26.jpg" />
 <img width="400" alt="Gripper from the top" src="images/08-gripper-top-view-dec26.jpg" />
@@ -123,7 +119,7 @@ I opened the arm's sketch and extrude again to see if I should make the arm long
 
 ## Fixing the design before printing
 
-The gripper worked in Onshape, but Onshape lets parts pass through each other, so I wanted to know if it would still work once it was printed. I used Claude (an AI assistant) to check my parts, and it found some problems I hadn't noticed. It also made the corrected parts, which were imported into my document as new tabs. My original parts are still there, and I saved a version before anything was changed.
+The gripper worked in Onshape, but Onshape lets parts pass through each other, so I wanted to know if it would still work once it was printed. I used Claude (an AI assistant) to check my parts, and it found some problems I hadn't noticed. 
 
 These were the problems and the fixes:
 
