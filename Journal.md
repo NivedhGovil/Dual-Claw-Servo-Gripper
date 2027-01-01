@@ -76,12 +76,6 @@ My 25-tooth gear was way too big for this distance, so I first changed it to **1
 
 Then I worked out the exact size the gears needed to be. Both gears are the same size, so the distance between their centers is equal to one gear's pitch diameter.
 
-* Pitch diameter = module × number of teeth
-* I took 0.15 mm off 13.38 as a little play, so the teeth don't jam when printed: 13.38 − 0.15 = **13.23 mm**
-* With **14 teeth**: module = 13.23 ÷ 14 = **0.945**
-* Outer diameter = module × (teeth + 2) = 0.945 × 16 = **15.12 mm**
-* Root diameter = module × (teeth − 2.5) = 0.945 × 11.5 = **10.87 mm**
-
 I picked 14 teeth because two equal gears with fewer than about 13 teeth can get stuck on each other, and more teeth would make each tooth smaller and weaker when printed.
 
 ## Making the gears turn together
@@ -119,8 +113,7 @@ I opened the arm's sketch and extrude again to see if I should make the arm long
 
 ## Fixing the design before printing
 
-The gripper worked in Onshape, but Onshape lets parts pass through each other, so I wanted to know if it would still work once it was printed. I used Claude (an AI assistant) to check my parts, and it found some problems I hadn't noticed. 
-
+The gripper worked in Onshape, but Onshape lets parts pass through each other, so I wanted to know if it would still work once it was printed. 
 These were the problems and the fixes:
 
 * **The claw would not turn.** The hole and the pin were both Ø4.92 mm, so there was no gap at all. The hole is now **Ø5.3 mm**.
@@ -132,9 +125,6 @@ These were the problems and the fixes:
 <img width="500" alt="Fixed servo mount" src="images/10-fixed-mount-dec28.jpg" />
 <img width="600" alt="Servo claw from below, with the pocket for the servo horn" src="images/11-servo-claw-horn-pocket-dec28.jpg" />
 
-The post on the mount is also 2.5 mm taller, so that both gears are at the same height. The teeth on the servo claw are turned by half a tooth, so the claws now close evenly in the middle.
-
-All the fixed parts are in a new assembly called **Assembly 2 (fixed)**, with a Revolute mate on each claw and a Gear relation, just like before. When one claw turns 19°, the other one turns 19° the opposite way, and they almost touch.
 
 <img width="550" alt="Fixed gripper in Assembly 2" src="images/12-fixed-gripper-dec28.jpg" />
 <img width="650" alt="Fixed gripper with the claws closed" src="images/13-fixed-gripper-closed-dec28.jpg" />
