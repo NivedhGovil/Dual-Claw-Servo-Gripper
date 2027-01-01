@@ -143,3 +143,10 @@ Later on, I realised that the cavity was too small to house the electronics, so 
 * https://lapse.hackclub.com/timelapse/UvffYeX0yG4f
 * https://lapse.hackclub.com/timelapse/19xCloPSRvPX
 * https://lapse.hackclub.com/timelapse/GFC-weWnOY--
+
+
+# 1 January, 2027
+
+## Adding more dimensions and lid to the handle
+
+I I added more dimensions, like the circles for the holes for the screws, and adjusted their positions on the handle, which took some time. I extruded them to a depth of 10 mm, and then I had another idea. Instead of using screws to fasten the lid, why can't I keep a sliding box so it's easier for people to remove and change batteries? So then I changed my design. I created a lid which, instead of using holes for screws, used a sliding mechanism like a sliding box. The length of the shaft for the sign-in box is 10 cm. I also thinned the faces of the shaft by 0.15 mm so that the lid can slide freely on the enclosure by using the thickened tool of Onshape. 
